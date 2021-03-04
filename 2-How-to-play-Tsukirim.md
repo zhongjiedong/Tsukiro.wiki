@@ -36,3 +36,9 @@ Clockwork is also included as well as Skyrim Sewers.
 Darkend makes an appearance as well, questless Dark Souls new land to explore and loot.
 
 Some of the dungeons you might be familiar with might not be so familiar anymore.
+
+# Levelling and character development
+
+This modlist utilises the Experience mod, you only gain experience for exploration and quest completion, in conjunction with this we have an Oblivion Style skill system. You must sleep to be able to get your skill points. You get 5 per level up and can assign them to ANY skill instead of having to level the skills by using them.
+
+As for skill overhauls, we have the newly released Odin to refresh the vanilla magic system, the perk tree we are using is Vokrii.
