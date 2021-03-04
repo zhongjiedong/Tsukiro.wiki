@@ -1,4 +1,7 @@
 Download Tsukirim here: https://drive.google.com/file/d/1fwnk2tr_uTy-1cUai3xWtp_DoXfus8D7/view?usp=sharing
+Download the save files here: https://mega.nz/file/zyZQGZKK#28o9IAhXQnG_2RzeXy9DHJLb2J5zW-QLlqMaBJlIA2c
+                              https://mega.nz/file/DmQmXLSA#tbL6QupSsx1tsebK6mqDBA_PTLd8U4AapTNEqWS6tFM
+
 
 Tsukirim is THIS big:
 
@@ -11,6 +14,10 @@ Firstly copy the game folder files to your main Skyrim directory:
 ![](https://i.imgur.com/OlRIeKY.png)
 
 ![](https://i.imgur.com/395rZPd.png)
+
+Secondly copy both save files to the following place:
+
+![](https://i.imgur.com/lV4PMHW.png)
 
 **Remember your paths won't be the same as mine, so improvise!**
 
@@ -38,4 +45,6 @@ Then double check Build Morphs is ticked here and click "Batch Build":
 
 ![](https://i.imgur.com/mCFFxBF.png)
 
-Then you're ready to roll!
+Once you get ingame just hit the "continue" button and once you load in, hit enter and you should get sent to character creation. 
+
+Have fun!
