@@ -10,19 +10,29 @@ Tsukirim is THIS big:
 
 So you've somehow managed to download Tsukirim (name pending), what do you do next?
 
-Firstly copy the game folder files to your main Skyrim directory:
+Firstly download the ENB binaries from here: http://enbdev.com/mod_tesskyrimse_v0452.htm
+
+Then copy these two files to your Skyrim directory (with the SkyrimSE.exe)
+
+![](https://i.imgur.com/Qdopj3g.png)
+
+Then copy the game folder files to your main Skyrim directory: 
 
 ![](https://i.imgur.com/OlRIeKY.png)
 
 ![](https://i.imgur.com/395rZPd.png)
 
-Secondly copy both save files to the following place:
+Secondly copy both save files to the following place: 
 
 ![](https://i.imgur.com/lV4PMHW.png)
 
 **Remember your paths won't be the same as mine, so improvise!**
 
-Next open up MO2 in the folder using the provided Modorganizer.exe and the first thing you should launch is bodyslide!
+Next open up MO2 in the folder using the provided Modorganizer.exe and the first thing you should do is create an empty mod and name it "Bodyslide output" 
+
+![](https://i.imgur.com/vwGvGSO.png)
+
+Then launch bodyslide!
 
 ![](https://i.imgur.com/e9sxVe4.png)
 
@@ -34,17 +44,19 @@ Click advanced and then browse:
 
 ![](https://i.imgur.com/kZlQKeX.png)
 
-Find wherever this is on your PC and press select folder:
+Find your newly created bodyslide output press select folder:
 
 ![](https://i.imgur.com/eaaJySj.png)
 
-Double check the top of your bodyslide looks like this:
+# Double check the top of your bodyslide looks like this, there should be 1926 outfits built and will take some minutes:
 
 ![](https://i.imgur.com/F7aVPiu.png)
 
 Then double check Build Morphs is ticked here and click "Batch Build":
 
 ![](https://i.imgur.com/mCFFxBF.png)
+
+## Close MO2 and re-open
 
 Once you get ingame just hit the "continue" button and once you load in, hit enter and you should get sent to character creation. 
 
