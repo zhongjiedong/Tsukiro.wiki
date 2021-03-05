@@ -58,6 +58,6 @@ Then double check Build Morphs is ticked here and click "Batch Build":
 
 ## Close MO2 and re-open
 
-Once you get ingame just hit the "continue" button and once you load in, hit enter and you should get sent to character creation. 
+Once you get ingame just hit the "continue" button and once you load in, **PRESS THE ENTER KEY ON YOUR KEYBOARD, YES THIS ONE**
 
-Have fun!
+![](https://images-na.ssl-images-amazon.com/images/I/61ZCiQjxkbL._AC_SL1001_.jpg)
