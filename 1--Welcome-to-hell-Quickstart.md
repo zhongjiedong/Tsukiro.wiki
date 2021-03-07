@@ -1,7 +1,7 @@
 Download Tsukirim here: https://drive.google.com/file/d/1fwnk2tr_uTy-1cUai3xWtp_DoXfus8D7/view?usp=sharing
 
-Download the save files here: [One](https://mega.nz/file/zyZQGZKK#28o9IAhXQnG_2RzeXy9DHJLb2J5zW-QLlqMaBJlIA2c)
-[Two](https://mega.nz/file/DmQmXLSA#tbL6QupSsx1tsebK6mqDBA_PTLd8U4AapTNEqWS6tFM)
+Download the save files here: [One](https://mega.nz/file/OiwiUQjA#xyUheLoY0kUSUAsTr_LGxvvgMxkdn9RkGhXS2ge32YY)
+[Two](https://mega.nz/file/W2hGGS6Z#pQFYRgcXhdH0495eGVFBKARNAiRpmj5nNREzCEb-Hs8)
 
 
 Tsukirim is THIS big:
