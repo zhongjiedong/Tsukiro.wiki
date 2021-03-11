@@ -3,6 +3,12 @@ Download Tsukirim here: https://drive.google.com/file/d/1fwnk2tr_uTy-1cUai3xWtp_
 Download the save files here: [One](https://mega.nz/file/OiwiUQjA#xyUheLoY0kUSUAsTr_LGxvvgMxkdn9RkGhXS2ge32YY)
 [Two](https://mega.nz/file/W2hGGS6Z#pQFYRgcXhdH0495eGVFBKARNAiRpmj5nNREzCEb-Hs8)
 
+Mirrors for gdrive in case of download saturation:
+
+https://drive.google.com/file/d/1R-Mk6KuVC6yFvjLSojMpNPWyzNAbwsHT/view?usp=sharing TsukirimDyndolod.7z
+https://drive.google.com/file/d/1tRZZL1h1gljvqbmDLJqw0Z2dSlsaiTub/view?usp=sharing TsukirimGrasscache.7z
+https://drive.google.com/file/d/1xEfpKV6DxEWRc5ZyG_kr9GirTjdD9s1E/view?usp=sharing tsukirimlodgen.7z
+https://mega.nz/file/7jQBWYpI#GB7JvNN6ZPWvsUJGCaAaGRdgbz3xgnhHEJi4NN5w6rw Baka pubic hair for females mirror, since the gdrive link is saturated 
 
 Tsukirim is THIS big:
 
