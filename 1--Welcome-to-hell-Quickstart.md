@@ -34,7 +34,7 @@ Find your newly created bodyslide output press select folder:
 
 ![](https://i.imgur.com/eaaJySj.png)
 
-# Double check the top of your bodyslide looks like this, there should be 1926 outfits built and will take some minutes:
+# Double check the top of your bodyslide looks like this, there should be 1500~ outfits built and will take some minutes:
 
 ![](https://i.imgur.com/F7aVPiu.png)
 
