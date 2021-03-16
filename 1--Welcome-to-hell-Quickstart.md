@@ -1,37 +1,16 @@
-Download Tsukirim here: https://drive.google.com/file/d/1fwnk2tr_uTy-1cUai3xWtp_DoXfus8D7/view?usp=sharing
-
-Download the save files here: [One](https://mega.nz/file/OiwiUQjA#xyUheLoY0kUSUAsTr_LGxvvgMxkdn9RkGhXS2ge32YY)
-[Two](https://mega.nz/file/W2hGGS6Z#pQFYRgcXhdH0495eGVFBKARNAiRpmj5nNREzCEb-Hs8)
-
-Mirrors for gdrive in case of download saturation:
-
-https://drive.google.com/file/d/1R-Mk6KuVC6yFvjLSojMpNPWyzNAbwsHT/view?usp=sharing TsukirimDyndolod.7z
-https://drive.google.com/file/d/1tRZZL1h1gljvqbmDLJqw0Z2dSlsaiTub/view?usp=sharing TsukirimGrasscache.7z
-https://drive.google.com/file/d/1xEfpKV6DxEWRc5ZyG_kr9GirTjdD9s1E/view?usp=sharing tsukirimlodgen.7z
+Download Tsukirim here: https://drive.google.com/file/d/1vTDcUx37nPeOC36N1bGkSypKz3ioRocT/view?usp=sharing
 
 https://mega.nz/file/7jQBWYpI#GB7JvNN6ZPWvsUJGCaAaGRdgbz3xgnhHEJi4NN5w6rw Baka pubic hair for females mirror, since the gdrive link is saturated 
 
-Tsukirim is THIS big:
-
-![](https://i.imgur.com/uavf6J6.png)
+Tsukirim is 70GB of downloads and about 145GB install (including the bodyslide files you will create)
 
 So you've somehow managed to download Tsukirim (name pending), what do you do next?
 
-Firstly download the ENB binaries from here: http://enbdev.com/mod_tesskyrimse_v0452.htm
-
-Then copy these two files to your Skyrim directory (with the SkyrimSE.exe)
-
-![](https://i.imgur.com/Qdopj3g.png)
-
-Then copy the game folder files to your main Skyrim directory: 
+Copy the game folder files to your main Skyrim directory: 
 
 ![](https://i.imgur.com/OlRIeKY.png)
 
 ![](https://i.imgur.com/395rZPd.png)
-
-Secondly copy both save files to the following place: 
-
-![](https://i.imgur.com/lV4PMHW.png)
 
 **Remember your paths won't be the same as mine, so improvise!**
 
