@@ -4,9 +4,19 @@ Change your block key here!
 
 ![](https://i.imgur.com/9ZXBNh1.png)
 
+# HOW TO CONFIGURE THE ULTIMATE DODGE MOD
+
+1. Set your SNEAK key to what you want dodge to be in the Skyrim controls:
+
+![](https://i.imgur.com/Gkrpmqx.png)
+
+2.In the Ultimate Dodge Mod MCM, set the sneak key to what you want your sneak to be:
+
+![](https://i.imgur.com/fMTFViM.png)
+
 ## Once ingame, press shift to dodge and then press INS twice to unstuck yourself, THEN SAVE. You shouldn't need to do anything else after this.
 
-CUSTOMISE YOUR BODY IN RACEMENU ONLY USING BHUNP MORPHS (FEMALE) OR HIMBO MORPHS (MALE). DO NOT EVER BUILD ANY BODY PRESET OTHER THAN THE ONE SET FOR YOU.
+CUSTOMISE YOUR BODY IN RACEMENU ONLY USING BHUNP MORPHS. DO NOT EVER BUILD ANY BODY PRESET OTHER THAN THE ONE SET FOR YOU.
 
 This modlist is heavily combat focused, trying to bring Skyrim's combat out of the middle ages.
 
@@ -25,7 +35,7 @@ This introduces FULL attack commitment. There is no sliding around BS here. You 
 
 This list includes Legacy of the Dragonborn and assumes you are the dragonborn, however with a twist. 
 
-Dragons randomly spawn 45-90 days after setting foot in Skyrim. Do not try and do the main quest until then it won't work. Explore the area you spawned in, play some modded quests and new lands. You become the Dragonborn after making a name for yourself in the world, not by default.
+Dragons randomly spawn 30-45 days after setting foot in Skyrim. Do not try and do the main quest until then it won't work. Explore the area you spawned in, play some modded quests and new lands. You become the Dragonborn after making a name for yourself in the world, not by default.
 
 For large DLC content we have the trilogy from Vicn: Vigilant, Glenmoril and Unslaad (in that order).
 
@@ -37,8 +47,10 @@ Darkend makes an appearance as well, questless Dark Souls new land to explore an
 
 Some of the dungeons you might be familiar with might not be so familiar anymore.
 
+Some Bandit locations will also not what you're used to.
+
 # Levelling and character development
 
-This modlist utilises the Experience mod, you only gain experience for exploration and quest completion, in conjunction with this we have an Oblivion Style skill system. You must sleep to be able to get your skill points. You get 5 per level up and can assign them to ANY skill instead of having to level the skills by using them.
+This modlist utilises the Experience mod, you only gain experience for exploration and quest completion, in conjunction with this we have an Oblivion Style skill system. You must sleep to be able to get your skill points. You get a certain amount per level up and can assign them to ANY skill instead of having to level the skills by using them.
 
 As for skill overhauls, we have the newly released Odin to refresh the vanilla magic system, the perk tree we are using is Vokrii.
