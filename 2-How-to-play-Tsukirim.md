@@ -4,7 +4,7 @@ Change your block key here!
 
 ![](https://i.imgur.com/9ZXBNh1.png)
 
-Once ingame, press shift to dodge and then press INS twice to unstuck yourself. You shouldn't need to do anything else after this.
+## Once ingame, press shift to dodge and then press INS twice to unstuck yourself, THEN SAVE. You shouldn't need to do anything else after this.
 
 CUSTOMISE YOUR BODY IN RACEMENU ONLY USING BHUNP MORPHS (FEMALE) OR HIMBO MORPHS (MALE). DO NOT EVER BUILD ANY BODY PRESET OTHER THAN THE ONE SET FOR YOU.
 
