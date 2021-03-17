@@ -14,7 +14,7 @@ Change your block key here!
 
 ![](https://i.imgur.com/fMTFViM.png)
 
-## Once ingame, press shift to dodge and then press INS twice to unstuck yourself, THEN SAVE. You shouldn't need to do anything else after this.
+## Once ingame, press YOUR DODGE KEY to dodge and then press INS twice to unstuck yourself, THEN SAVE. You shouldn't need to do anything else after this. My recommended key layout is this: Lctrl = Sneak, Shift = dodge, Lalt = sprint
 
 CUSTOMISE YOUR BODY IN RACEMENU ONLY USING BHUNP MORPHS. DO NOT EVER BUILD ANY BODY PRESET OTHER THAN THE ONE SET FOR YOU.
 
