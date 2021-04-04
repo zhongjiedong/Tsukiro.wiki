@@ -2,6 +2,8 @@ Download Tsukiro here: https://github.com/zhongjiedong/Tsukiro/releases/tag/0.1b
 
 https://mega.nz/file/7jQBWYpI#GB7JvNN6ZPWvsUJGCaAaGRdgbz3xgnhHEJi4NN5w6rw Baka pubic hair for females mirror, since the gdrive link is saturated 
 
+Equipment toggle as it's currently hidden: https://mega.nz/file/P2YD1ayI#peCd3ydGhwIowiHrS0Gy21FBvrrP9PW9pEDCAVEF0HQ
+
 Tsukirim is 70GB of downloads and about 175GB install (including the bodyslide files you will create)
 
 So you've somehow managed to download Tsukirio, what do you do next?
