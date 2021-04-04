@@ -1,4 +1,4 @@
-Download Tsukirim here: https://mega.nz/file/fyYGyJrK#GME8sb69UEmKCvJ_p4RMmlMzH44MA3SNDrKdc8dP0ro
+Download Tsukirim here: https://github.com/zhongjiedong/Tsukiro/releases/tag/0.1b
 
 https://mega.nz/file/7jQBWYpI#GB7JvNN6ZPWvsUJGCaAaGRdgbz3xgnhHEJi4NN5w6rw Baka pubic hair for females mirror, since the gdrive link is saturated 
 
