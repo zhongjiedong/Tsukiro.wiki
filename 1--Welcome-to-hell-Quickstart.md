@@ -52,6 +52,6 @@ Then double check Build Morphs is ticked here and click "Batch Build":
 
 Once you get ingame just hit the "continue" button:
 ![](https://i.imgur.com/GJwrIcS.jpg)
-and once you load in, **PRESS THE ENTER KEY ON YOUR KEYBOARD, YES THIS ONE**
+and once you load in looking at Helgen, **PRESS THE ENTER KEY ON YOUR KEYBOARD, YES THIS ONE**
 
 ![](https://images-na.ssl-images-amazon.com/images/I/61ZCiQjxkbL._AC_SL1001_.jpg)
