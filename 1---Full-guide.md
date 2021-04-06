@@ -1,14 +1,31 @@
-Download Tsukiro here: https://github.com/zhongjiedong/Tsukiro/releases
+## Start this ONLY AFTER doing the steps in the initial [README](https://github.com/zhongjiedong/Tsukiro/blob/main/README.md)
 
-https://mega.nz/file/7jQBWYpI#GB7JvNN6ZPWvsUJGCaAaGRdgbz3xgnhHEJi4NN5w6rw Baka pubic hair for females mirror, since the gdrive link is saturated 
+[Download Tsukiro here](https://github.com/zhongjiedong/Tsukiro/releases)
 
-Equipment toggle as it's currently hidden: https://mega.nz/file/P2YD1ayI#peCd3ydGhwIowiHrS0Gy21FBvrrP9PW9pEDCAVEF0HQ
+[Download Wabbajack here](https://github.com/wabbajack-tools/wabbajack/releases/download/2.4.3.2/Wabbajack.exe)
+
+[Baka pubic hair for females mirror]( https://mega.nz/file/7jQBWYpI#GB7JvNN6ZPWvsUJGCaAaGRdgbz3xgnhHEJi4NN5w6rw)
 
 Tsukirim is 70GB of downloads and about 175GB install (including the bodyslide files you will create)
 
-So you've somehow managed to download Tsukirio, what do you do next?
+Create a folder for Wabbajack on the _ROOT_ of a drive and place the Wabbajack.exe and the Tsukiro.wabbajack file in it:
 
-Copy the game folder files to your main Skyrim directory: 
+![](https://i.imgur.com/Ney6uNj.png)
+
+Double click on the Tsukiro.wabbajack file and fill in the paths as necessary according to your own PC:
+
+### NOTE IF YOU WANT TO PUT YOUR DOWNLOADS ON ANOTHER DRIVE, PLEASE USE YOUR BRAIN AND CHANGE THE PATH ACCORDINGLY
+
+![](https://i.imgur.com/pDuIrjj.jpg)
+
+Click the play button and wait for the installer to finish.
+
+
+***
+
+## Once the installer is done it should say "complete" with a green tick.
+
+Go into the folder where you set the installation to be and copy the game folder files to your main Skyrim directory: 
 
 ![](https://i.imgur.com/OlRIeKY.png)
 
@@ -50,8 +67,13 @@ Then double check Build Morphs is ticked here and click "Batch Build":
 
 ![](https://i.imgur.com/xauQiBG.png)
 
+## Run the game by selecting the following and clicking Run:
+![](https://i.imgur.com/v8hsB9L.png)
+
+
+
 Once you get ingame just hit the "continue" button:
 ![](https://i.imgur.com/GJwrIcS.jpg)
-and once you load in looking at Helgen, **PRESS THE ENTER KEY ON YOUR KEYBOARD, YES THIS ONE**
+and when you load in looking at Helgen, **PRESS THE ENTER KEY ON YOUR KEYBOARD, YES THIS ONE**
 
 ![](https://images-na.ssl-images-amazon.com/images/I/61ZCiQjxkbL._AC_SL1001_.jpg)
