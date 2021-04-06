@@ -1,8 +1,8 @@
-Download Tsukiro here: https://github.com/zhongjiedong/Tsukiro/releases
+[Download Tsukiro here](https://github.com/zhongjiedong/Tsukiro/releases)
 
-https://mega.nz/file/7jQBWYpI#GB7JvNN6ZPWvsUJGCaAaGRdgbz3xgnhHEJi4NN5w6rw Baka pubic hair for females mirror, since the gdrive link is saturated 
+[Download Wabbajack here](https://github.com/wabbajack-tools/wabbajack/releases/download/2.4.3.2/Wabbajack.exe)
 
-Equipment toggle as it's currently hidden: https://mega.nz/file/P2YD1ayI#peCd3ydGhwIowiHrS0Gy21FBvrrP9PW9pEDCAVEF0HQ
+[Baka pubic hair for females mirror]( https://mega.nz/file/7jQBWYpI#GB7JvNN6ZPWvsUJGCaAaGRdgbz3xgnhHEJi4NN5w6rw)
 
 Tsukirim is 70GB of downloads and about 175GB install (including the bodyslide files you will create)
 
