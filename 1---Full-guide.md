@@ -6,7 +6,7 @@
 
 [Baka pubic hair for females mirror]( https://mega.nz/file/7jQBWYpI#GB7JvNN6ZPWvsUJGCaAaGRdgbz3xgnhHEJi4NN5w6rw)
 
-Tsukirim is 70GB of downloads and about 175GB install (including the bodyslide files you will create)
+Tsukirim is 82GB of downloads and about 152GB install (including the bodyslide files you will create)
 
 Create a folder for Wabbajack on the _ROOT_ of a drive and place the Wabbajack.exe and the Tsukiro.wabbajack file in it:
 
