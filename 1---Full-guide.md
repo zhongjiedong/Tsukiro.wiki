@@ -47,10 +47,6 @@ Then double check Build Morphs is ticked here and click "Batch Build":
 
 ## Close MO2 and re-open
 
-### Triple check the new output folder you made is now ticked in MO2
-
-![](https://i.imgur.com/xauQiBG.png)
-
 ## Run the game by selecting the following and clicking Run:
 ![](https://i.imgur.com/v8hsB9L.png)
 
