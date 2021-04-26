@@ -4,7 +4,7 @@
 
 [Baka pubic hair for females mirror]( https://mega.nz/file/7jQBWYpI#GB7JvNN6ZPWvsUJGCaAaGRdgbz3xgnhHEJi4NN5w6rw)
 
-Tsukirim is 70GB of downloads and about 175GB install (including the bodyslide files you will create)
+Tsukirim is 82GB of downloads and about 152GB install (including the bodyslide files you will create)
 
 Copy the game folder files to your main Skyrim directory: 
 
@@ -14,27 +14,11 @@ Copy the game folder files to your main Skyrim directory:
 
 **Remember your paths won't be the same as mine, so improvise!**
 
-Next open up MO2 in the folder using the provided Modorganizer.exe and the first thing you should do is create an empty mod and name it "Bodyslide output" 
-
-![](https://i.imgur.com/vwGvGSO.png)
-
-Then launch bodyslide!
+Next open up MO2 in the folder using the provided Modorganizer.exe and the first thing you should do is launch bodyslide!
 
 ![](https://i.imgur.com/e9sxVe4.png)
 
-Once bodyslide is open go to the settings:
-
-![](https://i.imgur.com/DWdcqqK.png)
-
-Click advanced and then browse:
-
-![](https://i.imgur.com/kZlQKeX.png)
-
-Find your newly created bodyslide output press select folder:
-
-![](https://i.imgur.com/eaaJySj.png)
-
-# Double check the top of your bodyslide looks like this, there should be 1500~ outfits built and will take some minutes:
+# Double check the top of your bodyslide looks like this, there should be 1700~ outfits built and will take some minutes:
 
 ![](https://i.imgur.com/F7aVPiu.png)
 
