@@ -28,10 +28,6 @@ Then double check Build Morphs is ticked here and click "Batch Build":
 
 ## Close MO2 and re-open
 
-### Triple check the new output folder you made is now ticked in MO2
-
-![](https://i.imgur.com/xauQiBG.png)
-
 Once you get ingame just hit the "continue" button:
 ![](https://i.imgur.com/GJwrIcS.jpg)
 and once you load in looking at Helgen, **PRESS THE ENTER KEY ON YOUR KEYBOARD, YES THIS ONE**
