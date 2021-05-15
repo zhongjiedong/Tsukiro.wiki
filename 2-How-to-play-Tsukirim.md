@@ -24,12 +24,16 @@ Key mods:
 
 1. Inpa - Sekiro Combat.
 
-This prevents all damage taken if you block, however with some caveats. If you do not time your block, ie do not use block within 0.2 seconds of the attack landing, you will take stamina damage which is displayed at the bottom of your screen. If this fills up to 100%, you will get staggered and will probably take a lot of damage. Moral of the story here is git gud, arrows and magic can also be blocked.
+This prevents all damage taken if you block, however with some caveats. If you do not time your block, ie do not use block within 0.2 seconds of the attack landing, you will take health and stamina damage which is displayed at the bottom of your screen. If this fills up to 100%, you will get staggered and will take 5x damage until you recover. Moral of the story here is git gud, arrows and magic can also be blocked.
 
 
 2. Attack Behaviour Revamp
 
 This introduces FULL attack commitment. There is no sliding around BS here. You attack, you plant yourself. Plan around it. All weapons have an alternate attack mode if you tap both mouse buttons at once. 
+
+3. Skill and visual progression
+
+Animations will change as you level up your skills and unlock certain perks. Some animations are also tied to the equipment you're using. I won't list all the changes, there's too many and it's more interesting finding things out by yourself. These are not just visual changes, some animations actually do more hits while it's playing resulting in more damage.
 
 # Content and quests
 
@@ -51,6 +55,6 @@ Some Bandit locations will also not what you're used to.
 
 # Levelling and character development
 
-This modlist utilises the Experience mod, you only gain experience for exploration and quest completion, in conjunction with this we have an Oblivion Style skill system. You must sleep to be able to get your skill points. You get a certain amount per level up and can assign them to ANY skill instead of having to level the skills by using them.
+This modlist utilises the Experience mod, you only gain experience for exploration, reading books and quest completion, in conjunction with this we have an Oblivion Style skill system. You must sleep to be able to get your skill points. You get a certain amount per level up and can assign them to ANY skill instead of having to level the skills by using them. You can raise a skill by a maximum of 5 per level so plan accordingly, skills are capped depending on your level also.
 
 As for skill overhauls, we have the newly released Odin to refresh the vanilla magic system, the perk tree we are using is Vokrii.
