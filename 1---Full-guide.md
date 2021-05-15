@@ -57,3 +57,8 @@ Once you get ingame just hit the "continue" button:
 and when you load in looking at Helgen, **PRESS THE ENTER KEY ON YOUR KEYBOARD, YES THIS ONE**
 
 ![](https://images-na.ssl-images-amazon.com/images/I/61ZCiQjxkbL._AC_SL1001_.jpg)
+
+# NOW:
+
+
+[![Foo](https://i.imgur.com/042G5it.png)](https://github.com/zhongjiedong/Tsukiro/wiki/1---Full-guide)
