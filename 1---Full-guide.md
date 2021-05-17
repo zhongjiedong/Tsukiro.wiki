@@ -45,6 +45,10 @@ Then double check Build Morphs is ticked here and click "Batch Build":
 
 ![](https://i.imgur.com/mCFFxBF.png)
 
+You will get another dialogue popup, just press ok:
+
+![](https://i.imgur.com/kQgo90O.png)
+
 ## Close MO2 and re-open
 
 ## Run the game by selecting the following and clicking Run:
