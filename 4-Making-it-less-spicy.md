@@ -1,4 +1,4 @@
-# If you're not a fan of the sexlab related stuff, luckily for you there's some very simple steps you can take to remove 99% of the triggers for it.
+# If you're not a fan of the sexlab related stuff, luckily for you there are some very simple steps you can take to remove 99% of the triggers for it.
 
 ## 1. Disable ABMM
 
