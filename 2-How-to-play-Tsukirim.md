@@ -39,7 +39,7 @@ Animations will change as you level up your skills and unlock certain perks. Som
 
 This list includes Legacy of the Dragonborn and assumes you are the dragonborn, however with a twist. 
 
-Dragons randomly spawn 30-45 days after setting foot in Skyrim. Do not try and do the main quest until then it won't work. Explore the area you spawned in, play some modded quests and new lands. You become the Dragonborn after making a name for yourself in the world, not by default.
+Dragons at word walls will appear 15-22 days and randomly spawn 30-44 days after setting foot in Skyrim. Do not try and do the main quest until then it won't work. Explore the area you spawned in, play some modded quests and new lands. You become the Dragonborn after making a name for yourself in the world, not by default.
 
 For large DLC content we have the trilogy from Vicn: Vigilant, Glenmoril and Unslaad (in that order).
 
