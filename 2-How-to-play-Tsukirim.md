@@ -1,4 +1,4 @@
-Small setup steps
+Small setup steps - after you finish character creation and get put out in the world
 
 Change your block key here!
 
