@@ -56,11 +56,15 @@ You will get another dialogue popup, just press ok:
 
 
 
-Once you get ingame just hit the "continue" button:
-![](https://i.imgur.com/GJwrIcS.jpg)
-and when you load in looking at Helgen, **PRESS THE ENTER KEY ON YOUR KEYBOARD, YES THIS ONE**
+Once you get ingame just hit the "continue" button and press yes:
+![](https://i.imgur.com/yJVhhpf.png)
+and when you load in looking at Helgen, **PRESS THE ENTER KEY ON YOUR KEYBOARD**
 
-![](https://images-na.ssl-images-amazon.com/images/I/61ZCiQjxkbL._AC_SL1001_.jpg)
+![](https://i.imgur.com/JHNdg9w.jpg)
+
+# After creating your character you will get this popup, continue will take you to the game. Reload gear will randomly assign you a new set of starting items should you not like what you started with. Stay here will let you roam around in the starting room to do things like undress and go back into racemenu to adjust your booba.
+
+![](https://i.imgur.com/pOFaGo6.png)
 
 # NOW:
 
