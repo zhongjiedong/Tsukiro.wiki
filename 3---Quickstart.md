@@ -14,7 +14,7 @@ Copy the game folder files to your main Skyrim directory:
 
 **Remember your paths won't be the same as mine, so improvise!**
 
-Next open up MO2 in the folder using the provided Modorganizer.exe and the first thing you should do is launch bodyslide!
+Next open up MO2 in the folder using the provided Modorganizer.exe and the first thing you should do is launch bodyslide! (if it doesn't appear, shift right click the icon on the taskbar and click maximise)
 
 ![](https://i.imgur.com/e9sxVe4.png)
 
