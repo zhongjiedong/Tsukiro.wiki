@@ -51,6 +51,14 @@ You will get another dialogue popup, just press ok:
 
 ## Close MO2 and re-open
 
+### Now open the SSE Display Tweaks mod and open the ini file
+
+![](https://i.imgur.com/Ot9aASA.png)
+
+### Scroll down until you see these lines. Make sure to change them so they match the intended resolution of your monitor (1920x1080 for example). You can change the resolution scale to help with performance, the lower it is the worse it will look but the more fps you will get. Max is 1.0
+
+![](https://i.imgur.com/KZEgSlm.png)
+
 ## Run the game by selecting the following and clicking Run:
 ![](https://i.imgur.com/v8hsB9L.png)
 
