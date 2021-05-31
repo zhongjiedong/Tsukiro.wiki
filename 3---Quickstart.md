@@ -4,7 +4,7 @@
 
 [Baka pubic hair for females mirror]( https://mega.nz/file/7jQBWYpI#GB7JvNN6ZPWvsUJGCaAaGRdgbz3xgnhHEJi4NN5w6rw)
 
-Tsukirim is 82GB of downloads and about 152GB install (including the bodyslide files you will create)
+Tsukirim is 82GB of downloads and about 170GB install (including the bodyslide files you will create)
 
 Copy the game folder files to your main Skyrim directory: 
 
