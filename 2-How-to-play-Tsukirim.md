@@ -1,4 +1,4 @@
-Small setup steps - after you finish character creation and get put out in the world
+Small setup steps - after you finish character creation and get put out in the world - when you first load into spawn, unsheathe your weapons to unlock movement.
 
 Change your block key here!
 
