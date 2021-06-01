@@ -64,7 +64,7 @@ You will get another dialogue popup, just press ok:
 
 
 
-Once you get ingame just hit the "continue" button and press yes:
+Once you get ingame just hit the "continue" button and press yes(IF YOUR SAVE IS CORRUPT YOU HAVE NOT FOLLOWED THE INSTRUCTIONS, PLEASE READ THIS GUIDE AGAIN FROM THE TOP):
 ![](https://i.imgur.com/yJVhhpf.png)
 and when you load in looking at Helgen, **PRESS THE ENTER KEY ON YOUR KEYBOARD**
 
