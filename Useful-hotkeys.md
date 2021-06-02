@@ -22,3 +22,15 @@ L - move character along Y axis
 
 Hold Right Ctrl - reverse direction of above actions
 
+# Screenshots
+
+Print Screen - take screenshot
+
+` (above the tab key) - open console
+ 
+Console commands:
+
+TFC - toggle freecam
+TFC 1 - toggle freecam and freeze time
+SUCSM 1 - slow down camera
+
