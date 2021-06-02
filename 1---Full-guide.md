@@ -37,7 +37,7 @@ Next open up MO2 in the folder using the provided Modorganizer.exe and then laun
 
 ![](https://i.imgur.com/e9sxVe4.png)
 
-# Double check the top of your bodyslide looks like this. The red circled box must say "outfit filter" and the box next to it must say Tsukirim. There should be 2300~ outfits built and will take several minutes:
+# Double check the top of your bodyslide looks like this. The red circled box must say "outfit filter" (click the x to clear it) and the box next to it must say Tsukirim. There should be 2300~ outfits built and will take several minutes:
 
 ![](https://i.imgur.com/jMXxIDo.jpg)
 
