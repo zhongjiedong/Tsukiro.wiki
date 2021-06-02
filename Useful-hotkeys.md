@@ -31,6 +31,8 @@ Print Screen - take screenshot
 Console commands:
 
 TFC - toggle freecam
+
 TFC 1 - toggle freecam and freeze time
+
 SUCSM 1 - slow down camera
 
