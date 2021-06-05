@@ -1,9 +1,3 @@
-## Start this ONLY AFTER doing the steps in the initial [README](https://github.com/zhongjiedong/Tsukiro/blob/main/README.md)
-
-[Download Tsukiro here](https://github.com/zhongjiedong/Tsukiro/releases)
-
-[Download Wabbajack here](https://github.com/wabbajack-tools/wabbajack/releases/download/2.4.3.2/Wabbajack.exe)
-
 Open up MO2 in the folder using the provided Modorganizer.exe and then launch bodyslide! (if it doesn't appear, shift right click the icon on the taskbar and click maximise)
 
 ![](https://i.imgur.com/e9sxVe4.png)
