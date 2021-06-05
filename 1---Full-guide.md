@@ -55,7 +55,9 @@ You will get another dialogue popup, just press ok:
 
 ![](https://i.imgur.com/Ot9aASA.png)
 
-### Scroll down until you see these lines. Make sure to change them so they match the intended resolution of your monitor (1920x1080 for example). You can change the resolution scale to help with performance, the lower it is the worse it will look but the more fps you will get. Max is 1.0
+### Scroll down until you see these lines. Make sure to change them so they match the intended resolution of your monitor (1920x1080 for example). You can change the resolution scale to help with performance, the lower it is the worse it will look but the more fps you will get. Max is 1.0.
+
+## Should you choose to upscale your resolution you must also uncomment (remove the #) from the line that says #DisableBufferResizing=true
 
 ![](https://i.imgur.com/KZEgSlm.png)
 
