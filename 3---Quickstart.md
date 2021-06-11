@@ -1,22 +1,4 @@
-Open up MO2 in the folder using the provided Modorganizer.exe and then launch bodyslide! (if it doesn't appear, shift right click the icon on the taskbar and click maximise)
-
-![](https://i.imgur.com/e9sxVe4.png)
-
-# Double check the top of your bodyslide looks like this. The red circled box must say "outfit filter" (click the x to clear it) and the box next to it must say Tsukirim. There should be 2300~ outfits built and will take several minutes:
-
-![](https://i.imgur.com/jMXxIDo.jpg)
-
-Then double check Build Morphs is ticked here and click "Batch Build":
-
-![](https://i.imgur.com/mCFFxBF.png)
-
-You will get another dialogue popup, just press ok:
-
-![](https://i.imgur.com/kQgo90O.png)
-
-## Close MO2 and re-open
-
-### Now open the SSE Display Tweaks mod and open the ini file
+### Open the SSE Display Tweaks mod and open the ini file
 
 ![](https://i.imgur.com/Ot9aASA.png)
 
