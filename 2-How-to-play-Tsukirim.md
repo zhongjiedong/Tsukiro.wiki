@@ -16,7 +16,7 @@ Change your block key here!
 
 ## Once ingame, press YOUR DODGE KEY to dodge and then press FORWARD SLASH (/) twice to unstuck yourself, THEN SAVE. You shouldn't need to do anything else after this. My recommended key layout is this: Lctrl = Sneak, Shift = dodge, Lalt = sprint
 
-CUSTOMISE YOUR BODY IN RACEMENU ONLY USING BHUNP MORPHS OR HIMBO MORPHS. DO NOT EVER BUILD ANY BODY PRESET OTHER THAN THE ONE SET FOR YOU.
+CUSTOMISE YOUR BODY IN RACEMENU ONLY USING BHUNP MORPHS OR HIMBO MORPHS. YOU HAVE NO REASON TO EVER USE BODYSLIDE.
 
 This modlist is heavily combat focused, trying to bring Skyrim's combat out of the middle ages.
 
