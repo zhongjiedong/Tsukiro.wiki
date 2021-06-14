@@ -1,6 +1,6 @@
 # Yamete
 
-V - pause/unpause Yamete
+PGDN(Page down) - pause/unpause Yamete
 
 numpad / - toggle reaper's mercy
 
@@ -47,3 +47,7 @@ H - use Magicka Potion
 # Equipment toggle
 
 Down arrow key = toggle helmet off/on
+
+# Simple Lock-on
+
+V - Lock onto target
