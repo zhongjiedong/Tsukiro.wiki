@@ -39,5 +39,11 @@ SUCSM 1 - slow down camera
 # Smart Optimised Salves - Use potions in your inventory based on resource missing
 
 F - use Health Potion
+
 G - use Stamina Potion
+
 H - use Magicka Potion
+
+# Equipment toggle
+
+Down arrow key = toggle helmet off/on
