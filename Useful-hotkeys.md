@@ -25,6 +25,7 @@ Hold Right Ctrl - reverse direction of above actions
 # Screenshots
 
 Print Screen - take screenshot
+
 Scroll Lock - take screenshot with no UI
 
 If screenshots are not appearing you need to edit your paths like so:
