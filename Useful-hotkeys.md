@@ -20,6 +20,8 @@ L - move character along Y axis
 
 ; - move character along Z axis
 
+H - open Sexlab Tools to select scenes
+
 Hold Right Ctrl - reverse direction of above actions
 
 # Screenshots
