@@ -52,11 +52,11 @@ Once you get ingame just hit the "continue" button and press yes(IF YOUR SAVE IS
 ![](https://i.imgur.com/yJVhhpf.png)
 and when you load in looking at Helgen, **PRESS THE ENTER KEY ON YOUR KEYBOARD**
 
-![](https://i.imgur.com/JHNdg9w.jpg)
+![](https://i.imgur.com/FkYKOcZ.jpg)
 
 # After creating your character you will get this popup, continue will take you to the game. Reload gear will randomly assign you a new set of starting items should you not like what you started with. Stay here will let you roam around in the starting room to do things like undress and go back into racemenu to adjust your booba. Press Enter again to enter the game if you chose "stay here"
 
-![](https://i.imgur.com/FkYKOcZ.jpg)
+![](https://i.imgur.com/pOFaGo6.png)
 
 # NOW:
 
