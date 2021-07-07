@@ -33,9 +33,9 @@ Go into the folder where you set the installation to be and copy the contents of
 
 Next open up MO2 in the folder using the provided Modorganizer.exe
 
-### Now open the SSE Display Tweaks mod and open the ini file
+### Now open the SSE Display Tweaks ini mod and open the ini file
 
-![](https://i.imgur.com/Ot9aASA.png)
+![](https://i.imgur.com/0IiGEUh.png)
 
 ### Scroll down until you see these lines. Make sure to change them so they match the intended resolution of your monitor (1920x1080 for example). You can change the resolution scale to help with performance, the lower it is the worse it will look but the more fps you will get. Max is 1.0.
 
