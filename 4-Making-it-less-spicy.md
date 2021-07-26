@@ -4,11 +4,11 @@
 
 ![](https://i.imgur.com/D9Yn5Gy.png)
 
-##2. Turn off Yamete and rebind the key to something you'll never press.
+## 2. Turn off Yamete and rebind the key to something you'll never press.
 
 ![](https://i.imgur.com/FioKgNE.png)
 
-##3. Turn off Sexlab Eager NPCs
+## 3. Turn off Sexlab Eager NPCs
 
 ![](https://i.imgur.com/YXyhEZ7.png)
 
