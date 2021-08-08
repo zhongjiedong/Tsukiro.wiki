@@ -58,6 +58,6 @@ H - use Magicka Potion
 
 Down arrow key = toggle helmet off/on
 
-# Simple Lock-on
+# Obody
 
-V - Lock onto target
+O - open bodyslide preset list. Hover your cursor over a NPC to change them.
