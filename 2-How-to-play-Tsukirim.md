@@ -58,7 +58,7 @@ Some Bandit locations will also not what you're used to.
 
 # Levelling and character development
 
-This modlist utilises the Experience mod, you only gain experience for exploration, reading books and quest completion, in conjunction with this we have an Oblivion Style skill system. You must sleep to be able to get your skill points. You get a certain amount per level up and can assign them to ANY skill instead of having to level the skills by using them. You can raise a skill by a maximum of 5 per level so plan accordingly, skills are capped depending on your level also.
+This modlist utilises the Experience mod, you only gain experience for exploration, killing enemies, reading books and quest completion, in conjunction with this we have an Oblivion Style skill system. You must sleep to be able to get your skill points. You get a certain amount per level up and can assign them to ANY skill instead of having to level the skills by using them. You can raise a skill by a maximum of 5 per level so plan accordingly, skills are capped depending on your level also.
 
 ![](https://i.imgur.com/IlZ7yi3.png)
 
