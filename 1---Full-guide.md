@@ -1,10 +1,6 @@
 ## Start this ONLY AFTER doing the steps in the initial [README](https://github.com/zhongjiedong/Tsukiro/blob/main/README.md)
 
-[Download Tsukiro here](https://github.com/zhongjiedong/Tsukiro/releases)
-
-[Download Wabbajack here](https://github.com/wabbajack-tools/wabbajack/releases/download/2.4.3.2/Wabbajack.exe)
-
-Tsukirim is 82GB of downloads and about 170GB install
+[Download Wabbajack here](https://www.wabbajack.org)
 
 Create a folder for Wabbajack on the _ROOT_ of a drive and place the Wabbajack.exe and the Tsukiro.wabbajack file in it:
 
