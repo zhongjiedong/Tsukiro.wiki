@@ -19,6 +19,8 @@ Click the play button and wait for the installer to finish.
 
 ## Once the installer is done it should say "complete" with a green tick.
 
+![](https://i.imgur.com/LL6rr2y.jpg)
+
 Go into the folder where you set the installation to be and copy the contents of the  "Game Folder Files" folder to your main Skyrim directory: 
 
 ![](https://i.imgur.com/odtVrZk.png)
