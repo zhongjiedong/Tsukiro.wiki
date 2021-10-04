@@ -54,7 +54,9 @@ and when you load in looking at Helgen, **PRESS THE ENTER KEY ON YOUR KEYBOARD**
 
 ![](https://i.imgur.com/pOFaGo6.png)
 
-# NOW:
+# There is no MCM configuration needed in this modlist. It plays out of the box without any setup once you have gotten ingame.
+
+# Gameplay tips:
 
 
 [![Foo](https://i.imgur.com/042G5it.png)](https://github.com/zhongjiedong/Tsukiro/wiki/2-How-to-play-Tsukirim)
