@@ -26,7 +26,9 @@ Key mods:
 
 This prevents all damage taken if you block, however with some caveats. If you do not time your block, ie do not use block within 0.2 seconds of the attack landing, you will take health and stamina damage which is displayed at the bottom of your screen. If this fills up to 100%, you will get staggered and will take 5x damage until you recover. Moral of the story here is git gud, arrows and magic can also be blocked.
 
-2. Yamete! The combat sex mod of this list. By default you have a 33% chance to lose a piece of armour when you take a hit. Timed parries do not count as hits so getting good at that is essential to staying on your feet and not being stripped all the time. Once you are down to 1 piece of armour the next hit will knock you down and the npc who landed the last hit will assault you in a sexlab scene.
+2. Yamete! 
+
+The combat sex mod of this list. By default you have a 33% chance to lose a piece of armour when you take a hit. Timed parries do not count as hits so getting good at that is essential to staying on your feet and not being stripped all the time. Once you are down to 1 piece of armour the next hit will knock you down and the npc who landed the last hit will assault you in a sexlab scene.
 
 3. Attack Behaviour Revamp
 
