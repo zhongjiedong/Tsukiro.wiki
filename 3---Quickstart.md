@@ -26,4 +26,4 @@ and when you load in looking at Helgen, **PRESS THE ENTER KEY ON YOUR KEYBOARD**
 # NOW:
 
 
-[![Foo](https://i.imgur.com/042G5it.png)](https://github.com/zhongjiedong/Tsukiro/wiki/2-How-to-play-Tsukirim)
+[![Foo](https://i.imgur.com/042G5it.png)](https://github.com/zhongjiedong/Tsukiro/wiki/2-How-to-play-Tsukiro)
