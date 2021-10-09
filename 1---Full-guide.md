@@ -14,6 +14,10 @@ Double click on the Tsukiro.wabbajack file and fill in the paths as necessary ac
 
 Click the play button and wait for the installer to finish.
 
+If you get stuck on any mega downloads, download these manually in a browser and move them *untouched* to the downloads folder you set:
+
+https://github.com/zhongjiedong/Tsukiro/wiki/Commonly-failing-downloads
+
 
 ***
 
