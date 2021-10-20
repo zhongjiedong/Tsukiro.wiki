@@ -57,7 +57,3 @@ H - use Magicka Potion
 # Equipment toggle
 
 Down arrow key = toggle helmet off/on
-
-# Obody
-
-O - open bodyslide preset list. Hover your cursor over a NPC to change them.
