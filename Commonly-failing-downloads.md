@@ -1,7 +1,5 @@
 Please download the mods here manually if Wabbajack is having trouble downloading them automatically:
 
-https://mega.nz/file/IS4EjJhC#inP4yfb3i-UO_sx790OpoFDk81x-WIRf9WcBeKxnmYo - Smooth Random Magic Idle Animation
-
 https://mega.nz/file/4LxGTALK#7I8XPLnIW0PxR_r_nXMP-9ZUnZ16MlFVMdFdgGy-gF0 - Smooth Random Blocking Animation
 
 https://mega.nz/file/uH4E2JYD#sbGEhsJkXjWQol5ZmmYnCDuLtGAhjh73UZGVZsgMcFs - Ryan Reos Elf Paladin
