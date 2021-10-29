@@ -1,3 +1,7 @@
+# True directional movement
+
+Target lock - V
+
 # Yamete
 
 PGDN(Page down) - pause/unpause Yamete
