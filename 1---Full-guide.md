@@ -6,7 +6,9 @@ Create a folder for Wabbajack on the _ROOT_ of a drive and place the Wabbajack.e
 
 ![](https://i.imgur.com/Ney6uNj.png)
 
-Double click on the Tsukiro.wabbajack file and fill in the paths as necessary according to your own PC:
+Click on the download icon in Wabbajack and fill in the paths as necessary according to your own PC:
+
+![](https://raw.githubusercontent.com/zhongjiedong/Tsukiro/main/2021-11-07%2017_27_22-Wabbajack.png)
 
 ### NOTE IF YOU WANT TO PUT YOUR DOWNLOADS ON ANOTHER DRIVE, PLEASE USE YOUR BRAIN AND CHANGE THE PATH ACCORDINGLY
 
