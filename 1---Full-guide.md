@@ -38,6 +38,11 @@ Next open up MO2 in the folder using the provided Modorganizer.exe
 
 ![](https://i.imgur.com/KZEgSlm.png)
 
+## Set DPI Scaling
+In the Tsukiro\Tsukiro Stock Game folder, please right click on SkyrimSE.exe and then click on properties. On the Compatability tab, click on Change high DPI settings and make sure it looks like the following:
+
+![](https://cdn.discordapp.com/attachments/694254949944655953/847772081030299648/skyrim-scaling.png)
+
 ## Run the game by selecting the following and clicking Run:
 ![](https://i.imgur.com/v8hsB9L.png)
 
