@@ -12,26 +12,17 @@ Double click on the Tsukiro.wabbajack file and fill in the paths as necessary ac
 
 ![](https://i.imgur.com/pDuIrjj.jpg)
 
-Click the play button and wait for the installer to finish.
-
-If you get stuck on any mega downloads, download these manually in a browser and move them *untouched* to the downloads folder you set:
+Download these manually in a browser and move them *untouched* to the downloads folder you set:
 
 https://github.com/zhongjiedong/Tsukiro/wiki/Commonly-failing-downloads
 
+Click the play button and wait for the installer to finish.
 
 ***
 
 ## Once the installer is done it should say "complete" with a green tick.
 
 ![](https://i.imgur.com/LL6rr2y.jpg)
-
-Go into the folder where you set the installation to be and copy the contents of the  "Game Folder Files" folder to your main Skyrim directory: 
-
-![](https://i.imgur.com/odtVrZk.png)
-
-![](https://i.imgur.com/395rZPd.png)
-
-**Remember your paths won't be the same as mine, so improvise!**
 
 Next open up MO2 in the folder using the provided Modorganizer.exe
 
