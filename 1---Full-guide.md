@@ -26,6 +26,10 @@ Click the play button and wait for the installer to finish.
 
 Next open up MO2 in the folder using the provided Modorganizer.exe
 
+You will be prompted with the following dialogue box, just click yes:
+
+![](https://raw.githubusercontent.com/zhongjiedong/Tsukiro/main/2021-11-07%2016_11_47-Skyrim%20Special%20Edition%20%E2%80%93%20Mod%20Organizer%20v2.4.2%20(zhongjiedong_).png)
+
 ### Now open the SSE Display Tweaks ini mod and open the ini file
 
 ![](https://i.imgur.com/0IiGEUh.png)
