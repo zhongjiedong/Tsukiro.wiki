@@ -26,10 +26,6 @@ Click the play button and wait for the installer to finish.
 
 Next open up MO2 in the folder using the provided Modorganizer.exe
 
-You will be prompted with the following dialogue box, just click yes:
-
-![](https://raw.githubusercontent.com/zhongjiedong/Tsukiro/main/2021-11-07%2016_11_47-Skyrim%20Special%20Edition%20%E2%80%93%20Mod%20Organizer%20v2.4.2%20(zhongjiedong_).png)
-
 ### Now open the SSE Display Tweaks ini mod and open the ini file
 
 ![](https://i.imgur.com/0IiGEUh.png)
@@ -43,13 +39,14 @@ You will be prompted with the following dialogue box, just click yes:
 ## Run the game by selecting the following and clicking Run:
 ![](https://i.imgur.com/v8hsB9L.png)
 
+You will be prompted with the following dialogue box, just click yes and yes for the registry pop up:
+
+![](https://raw.githubusercontent.com/zhongjiedong/Tsukiro/main/2021-11-07%2016_11_47-Skyrim%20Special%20Edition%20%E2%80%93%20Mod%20Organizer%20v2.4.2%20(zhongjiedong_).png)
 
 
-Once you get ingame just hit the "continue" button and press yes(IF YOUR SAVE IS CORRUPT YOU HAVE NOT FOLLOWED THE INSTRUCTIONS, PLEASE READ THIS GUIDE AGAIN FROM THE TOP):
+Once you get ingame just hit the "continue" button and press yes:
+
 ![](https://i.imgur.com/yJVhhpf.png)
-and when you load in looking at Helgen, **PRESS THE ENTER KEY ON YOUR KEYBOARD**
-
-![](https://i.imgur.com/FkYKOcZ.jpg)
 
 # After creating your character you will get this popup, continue will take you to the game. Reload gear will randomly assign you a new set of starting items and Stay here will let you roam around in the starting room. Press Enter again to enter the game if you chose "stay here"
 
