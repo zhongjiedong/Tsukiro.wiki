@@ -28,7 +28,7 @@ This prevents all damage taken if you block, however with some caveats. If you d
 
 2. Yamete! 
 
-The combat sex mod of this list. By default you have a 33% chance to lose a piece of armour when you take a hit. Timed parries do not count as hits so getting good at that is essential to staying on your feet and not being stripped all the time. Once you are down to 1 piece of armour the next hit will knock you down and the npc who landed the last hit will assault you in a sexlab scene.
+The combat sex mod of this list. By default you have a 25% chance to lose a piece of armour when you take a hit. Timed parries do not count as hits so getting good at that is essential to staying on your feet and not being stripped all the time. Once you are down to 1 piece of armour the next hit will knock you down and the npc who landed the last hit will assault you in a sexlab scene.
 
 3. Attack Behaviour Revamp
 
@@ -42,15 +42,19 @@ Animations will change as you level up your skills and unlock certain perks. Som
 
 This list includes Legacy of the Dragonborn and assumes you are the dragonborn, however with a twist. 
 
-Dragons at word walls will appear 15-22 days and randomly spawn 30-44 days after setting foot in Skyrim. You must absorb a dragon soul for the main quest to begin. Explore the area you spawned in, play some modded quests and new lands. You become the Dragonborn after making a name for yourself in the world, not by default.
+Dragons at word walls will appear 7-14 days and randomly spawn 14-28 days after setting foot in Skyrim. You must absorb a dragon soul for the main quest to begin. Explore the area you spawned in, play some modded quests and new lands. You become the Dragonborn after making a name for yourself in the world, not by default.
 
 For large DLC content we have the trilogy from Vicn: Vigilant, Glenmoril and Unslaad (in that order).
 
 Maids II: Deception also comes in at a full DLC sized content.
 
+Maelstrom is a short quest with some followers rewarded
+
+The Shadow of Meresis is a short quest with some interesting puzzles
+
 Clockwork is also included as well as Skyrim Sewers. 
 
-Darkend makes an appearance as well, questless Dark Souls new land to explore and loot.
+Darkend makes an appearance as well, questless Dark Souls inspired new land to explore and loot.
 
 Some of the dungeons you might be familiar with might not be so familiar anymore.
 
