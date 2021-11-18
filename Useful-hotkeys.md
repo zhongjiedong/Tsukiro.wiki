@@ -52,7 +52,7 @@ TFC 1 - toggle freecam and freeze time
 
 SUCSM 1 - slow down camera
 
-# Smart Optimised Salves - Use potions in your inventory based on resource missing
+# Optimal Potion Hotkey - Use potions in your inventory based on resource missing
 
 F - use Health Potion
 
