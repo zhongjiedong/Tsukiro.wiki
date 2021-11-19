@@ -2,6 +2,17 @@
 
 Fast travel is limited in this modlist, you can only travel from signposts on the road or craft a consumable item at a cooking pot.
 
+If your signs no longer give you the option to fast travel:
+
+Open Console
+
+type "stopquest aSOS_SignFinderQuest"
+
+type "startquest aSOS_SignFinderQuest"
+
+(without quotes)
+
+
 ### How do I start the main story quest? 
 
 Don't worry about it, just go do other stuff. You'll get to it eventually
