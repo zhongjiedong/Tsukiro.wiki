@@ -10,6 +10,8 @@ https://mega.nz/file/RGpgES6a#4THZdwCbJHlVHZchOHFbtea5J7QcDFvjHZpiHCVywXw - BDOR
 
 https://mega.nz/file/8T4ixLCB#YKQw5EDFdL1_e-5G_JB8WgmUkJ8N0kNtpzeOwUHZcZY - Smooth Random Sprint Animation
 
+https://drive.google.com/file/d/12tL3_kpm_KXlQvQqEnK3zOAl-sm_H3Fw/view    - ENB Particle Patch SE
+
 https://drive.google.com/file/d/1L75e_NR6rCrCXK16icDmPOGNcRQSfZuR/view    - Pinup Cheongsam BHUNP 
 
 https://drive.google.com/uc?id=12hqOZbfeFK0zXJxpzsEXsyQyDclDQaZk          - Improved Camera beta 4
