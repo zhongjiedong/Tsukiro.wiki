@@ -2,7 +2,7 @@
 
 [Download Wabbajack here](https://www.wabbajack.org)
 
-Create a folder for Wabbajack on the _ROOT_ of a drive and place the Wabbajack.exe and the Tsukiro.wabbajack file in it:
+Create a folder for Wabbajack on the _ROOT_ of a drive and place the Wabbajack.exe file in it:
 
 ![](https://i.imgur.com/Ney6uNj.png)
 
