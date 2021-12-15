@@ -59,6 +59,8 @@ You can just remove the MO2 folder and be done with it. SKSE and ENB files will 
 
 I reside here for any questions related to playing the modlist: https://discord.gg/VVRWPJmgf7
 
+If you have a bug report please use the github issue reporter, otherwise I will most likely ignore it if you just ping me on discord.
+
 ### I want to support your work!
 
 I thank you for that thought but you should probably donate to Wabbajack first. Link [here](https://www.patreon.com/user/overview?u=11907933).
