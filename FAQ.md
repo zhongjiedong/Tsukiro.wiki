@@ -41,7 +41,7 @@ Go into your lesser powers and use the "wash and rinse" power.
 
 Enable these mods at the bottom of your MO2:
 
-![](https://raw.githubusercontent.com/zhongjiedong/Tsukiro/1.1.65b/2021-12-15%2000_19_40-Skyrim%20Special%20Edition%20%E2%80%93%20Mod%20Organizer%20v2.4.2%20(zhongjiedong_).png)
+![](https://raw.githubusercontent.com/zhongjiedong/Tsukiro/main/2021-12-15%2000_19_40-Skyrim%20Special%20Edition%20%E2%80%93%20Mod%20Organizer%20v2.4.2%20(zhongjiedong_).png)
 
 ### Controller support
 
