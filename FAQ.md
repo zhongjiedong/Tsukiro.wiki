@@ -2,13 +2,17 @@
 
 Fast travel is limited in this modlist, you can only travel from signposts on the road or craft a consumable item at a cooking pot.
 
+Vanilla travel options such as carriages and ferries still exist, there are also more of them.
+
+The Dev Aveza is an airship you gain from progressing the Legacy of the Dragonborn quests, this can also function as fast travel and even has locations you wouldn't normally have.
+
 If your signs no longer give you the option to fast travel:
 
 Open Console
 
-type "stopquest aSOS_SignFinderQuest"
+type "stopquest aSOS_StartGameQuest"
 
-type "startquest aSOS_SignFinderQuest"
+type "startquest aSOS_StartGameQuest"
 
 (without quotes)
 
