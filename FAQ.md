@@ -35,7 +35,9 @@ Go into your lesser powers and use the "wash and rinse" power.
 
 ### Ultrawide Options
 
-Read [Here](https://docs.google.com/document/d/1D3Yapmu_IkTWSszJ4h9wpNxgNLCi46f7XiJknpdMb6E/edit?usp=sharing)
+Enable these mods at the bottom of your MO2:
+
+![](https://raw.githubusercontent.com/zhongjiedong/Tsukiro/1.1.65b/2021-12-15%2000_19_40-Skyrim%20Special%20Edition%20%E2%80%93%20Mod%20Organizer%20v2.4.2%20(zhongjiedong_).png)
 
 ### Controller support
 
