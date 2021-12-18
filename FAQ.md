@@ -10,9 +10,9 @@ If your signs no longer give you the option to fast travel:
 
 Open Console
 
-type "stopquest aSOS_StartGameQuest"
+type "player.stopquest aSOS_StartGameQuest"
 
-type "startquest aSOS_StartGameQuest"
+type "player.startquest aSOS_StartGameQuest"
 
 (without quotes)
 
