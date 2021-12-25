@@ -1,7 +1,5 @@
 Please download the mods here manually if Wabbajack is having trouble downloading them automatically:
 
-https://mega.nz/file/4LxGTALK#7I8XPLnIW0PxR_r_nXMP-9ZUnZ16MlFVMdFdgGy-gF0 - Smooth Random Blocking Animation
-
 https://mega.nz/file/uH4E2JYD#sbGEhsJkXjWQol5ZmmYnCDuLtGAhjh73UZGVZsgMcFs - Ryan Reos Elf Paladin
 
 https://mega.nz/file/RTZA2b4B#WcFLVQw8g0175FRTsskJASEVETWDkMMd4Rsi-JQ21X4 - BHUNP 3BBB Leather Thief
