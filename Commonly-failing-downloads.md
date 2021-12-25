@@ -4,7 +4,7 @@ https://mega.nz/file/4LxGTALK#7I8XPLnIW0PxR_r_nXMP-9ZUnZ16MlFVMdFdgGy-gF0 - Smoo
 
 https://mega.nz/file/uH4E2JYD#sbGEhsJkXjWQol5ZmmYnCDuLtGAhjh73UZGVZsgMcFs - Ryan Reos Elf Paladin
 
-https://mega.nz/file/RTZA2b4B#WcFLVQw8g0175FRTsskJASEVETWDkMMd4Rsi-JQ21X4 - BHUNP 3BBB Leather Thief BHUNP
+https://mega.nz/file/RTZA2b4B#WcFLVQw8g0175FRTsskJASEVETWDkMMd4Rsi-JQ21X4 - BHUNP 3BBB Leather Thief
 
 https://mega.nz/file/RGpgES6a#4THZdwCbJHlVHZchOHFbtea5J7QcDFvjHZpiHCVywXw - BDOR Aquila
 
