@@ -46,11 +46,6 @@ In the Tsukiro\Tsukiro Stock Game folder, please right click on SkyrimSE.exe and
 ## Run the game by selecting the following and clicking Run:
 ![](https://i.imgur.com/v8hsB9L.png)
 
-You will be prompted with the following dialogue box, just click yes and yes for the registry pop up:
-
-![](https://raw.githubusercontent.com/zhongjiedong/Tsukiro/main/2021-11-07%2016_11_47-Skyrim%20Special%20Edition%20%E2%80%93%20Mod%20Organizer%20v2.4.2%20(zhongjiedong_).png)
-
-
 Once you get ingame just hit the "continue" button and press yes:
 
 ![](https://i.imgur.com/yJVhhpf.png)
