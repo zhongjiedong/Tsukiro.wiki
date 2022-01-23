@@ -18,7 +18,7 @@ Lovers Lab
 
 Vector Plexus
 
-Log in to all 3 before continuing.
+Log in to all 3 in your web browser and then wabbajack before continuing.
 
 ![](https://raw.githubusercontent.com/zhongjiedong/Tsukiro/main/2022-01-23%2003_02_14-Window.png)
 
