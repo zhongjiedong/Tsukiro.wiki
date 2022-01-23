@@ -6,6 +6,20 @@ Create a folder for Wabbajack on the _ROOT_ of a drive and place the Wabbajack.e
 
 ![](https://i.imgur.com/Ney6uNj.png)
 
+Once Wabbajack is open click on the cogwheel on the top right:
+
+![](https://raw.githubusercontent.com/zhongjiedong/Tsukiro/main/2022-01-23%2003_00_13-Window.png)
+
+You need accounts for the following websites:
+
+Nexus Mods
+Lovers Lab
+Vector Plexus
+
+Log in to all 3 before continuing.
+
+![](https://raw.githubusercontent.com/zhongjiedong/Tsukiro/main/2022-01-23%2003_02_14-Window.png)
+
 Click on the download icon in Wabbajack and fill in the paths as necessary according to your own PC:
 
 ![](https://raw.githubusercontent.com/zhongjiedong/Tsukiro/main/2021-11-07%2017_27_22-Wabbajack.png)
