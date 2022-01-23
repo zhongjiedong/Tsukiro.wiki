@@ -13,7 +13,9 @@ Once Wabbajack is open click on the cogwheel on the top right:
 You need accounts for the following websites:
 
 Nexus Mods
+
 Lovers Lab
+
 Vector Plexus
 
 Log in to all 3 before continuing.
