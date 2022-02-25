@@ -14,7 +14,9 @@ https://www.loverslab.com/files/file/16227-se-team-tals-dm-bdor-dobart-smp-3babh
 
 https://www.loverslab.com/files/file/17864-ero-selene-bhunp-conversion/
 
-File 1: GS_SLAL SE 20 02.7z, File 2: GS_SLAL SE Creatures 20 02.7z
+File 1: GS_SLAL SE 20 02.7z
+
+File 2: GS_SLAL SE Creatures 20 02.7z
 https://www.loverslab.com/files/file/8148-gsposes-slal/
 
 https://www.loverslab.com/files/file/18500-maelstrom-norse-dungeon-quest-mod-se/
