@@ -30,7 +30,7 @@ Click on the download icon in Wabbajack and fill in the paths as necessary accor
 
 ![](https://i.imgur.com/pDuIrjj.jpg)
 
-Download these manually in a browser and move them *untouched* to the downloads folder you set:
+## Download these manually in a browser and move them *untouched* to the downloads folder you set:
 
 https://github.com/zhongjiedong/Tsukiro/wiki/Commonly-failing-downloads
 
