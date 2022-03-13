@@ -34,7 +34,7 @@ Download these manually in a browser and move them *untouched* to the downloads 
 
 https://github.com/zhongjiedong/Tsukiro/wiki/Commonly-failing-downloads
 
-Click the play button and wait for the installer to finish.
+Click the play button and wait for the installer to finish. Lovers Lab downloads will prompt you to download them inside the WJ browser.
 
 ***
 
