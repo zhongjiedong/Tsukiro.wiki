@@ -44,7 +44,7 @@ On the main menu, click on load and then "show all characters". Find the save na
 
 ### Removing the Modlist
 
-You can just remove the MO2 folder and be done with it. SKSE and ENB files will still be in your game folder so I recommend using [ENB and ReShade Manager](https://www.nexusmods.com/skyrimspecialedition/mods/4143) if you want to remove the ENB.
+Simply delete the folder in which you installed the modlist
 
 ### I have a question/I have a bug
 
