@@ -6,7 +6,7 @@ The Dev Aveza is an airship you gain from progressing the Legacy of the Dragonbo
 
 ### How do I start the main story quest? 
 
-Don't worry about it, just go do other stuff. You'll get to it eventually
+You must absorb a dragon soul.
 
 ### Help! I can't jump anymore.
 
