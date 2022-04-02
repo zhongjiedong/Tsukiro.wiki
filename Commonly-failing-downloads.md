@@ -45,3 +45,5 @@ https://build.wabbajack.org/authored_files/direct_link/bodyslide6.7z_4effb955-be
 https://build.wabbajack.org/authored_files/direct_link/bodyslide7.7z_6cd79c8d-b028-42e5-8efe-e7986209462c
 
 https://build.wabbajack.org/authored_files/direct_link/High%20Poly%20Vanilla%20NPCs.7z_0c8eb890-3ed0-4c1d-a044-70e33503680d
+
+https://build.wabbajack.org/authored_files/direct_link/Serenity%203DNPC%20BSA%20Proper.7z_fdc6bf82-2a9c-4ed1-bd1d-1408cb02ef49
