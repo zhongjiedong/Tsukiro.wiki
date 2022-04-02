@@ -43,3 +43,5 @@ https://build.wabbajack.org/authored_files/direct_link/bodyslide5.7z_a97c67bf-5e
 https://build.wabbajack.org/authored_files/direct_link/bodyslide6.7z_4effb955-be15-490f-b3a0-e732254702a1
 
 https://build.wabbajack.org/authored_files/direct_link/bodyslide7.7z_6cd79c8d-b028-42e5-8efe-e7986209462c
+
+https://build.wabbajack.org/authored_files/direct_link/High%20Poly%20Vanilla%20NPCs.7z_0c8eb890-3ed0-4c1d-a044-70e33503680d
