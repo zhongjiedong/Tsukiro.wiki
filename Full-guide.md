@@ -75,4 +75,4 @@ Once you get ingame just hit the "continue" button and press yes:
 # Gameplay tips:
 
 
-[![Foo](https://i.imgur.com/042G5it.png)](https://github.com/zhongjiedong/Tsukiro/wiki/2-How-to-play-Tsukiro)
+[![Foo](https://i.imgur.com/042G5it.png)](https://github.com/zhongjiedong/Tsukiro/wiki/How-to-play-Tsukiro)
