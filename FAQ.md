@@ -54,4 +54,4 @@ If you have a bug report please use the github issue reporter, otherwise I will 
 
 ### I want to support your work!
 
-I thank you for that thought but you should probably donate to Wabbajack first. Link [here](https://www.patreon.com/user/overview?u=11907933).
+I thank you for that thought but this is just a hobby and I want to keep it that way.
