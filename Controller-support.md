@@ -1,6 +1,6 @@
 The modlist contains the following mods to make controllers smoother and more viable with this list:
 
-[Smart Optimal Salves](https://www.nexusmods.com/skyrimspecialedition/mods/42402)
+[Hotkey Potions](https://www.nexusmods.com/skyrimspecialedition/mods/60243)
 
 [Serio's Cycle Hotkeys](https://www.nexusmods.com/skyrimspecialedition/mods/27184)
 
