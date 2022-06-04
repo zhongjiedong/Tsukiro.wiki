@@ -8,8 +8,6 @@ https://mega.nz/file/RGpgES6a#4THZdwCbJHlVHZchOHFbtea5J7QcDFvjHZpiHCVywXw - BDOR
 
 https://drive.google.com/file/d/12tL3_kpm_KXlQvQqEnK3zOAl-sm_H3Fw/view    - ENB Particle Patch SE
 
-https://drive.google.com/file/d/1L75e_NR6rCrCXK16icDmPOGNcRQSfZuR/view    - Pinup Cheongsam BHUNP 
-
 https://drive.google.com/uc?id=12hqOZbfeFK0zXJxpzsEXsyQyDclDQaZk          - Improved Camera beta 4
 
 https://drive.google.com/file/d/1MLyn1f44aEBlO0NNJGDLA0OXwDvk7hvD         - Smooth Motion pack 5.3
