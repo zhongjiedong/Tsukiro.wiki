@@ -23,19 +23,24 @@ This modlist is heavily combat focused, trying to bring Skyrim's combat out of t
 
 Key mods:
 
-1. Inpa - Sekiro Combat.
+1. Elden parry
 
-This prevents all damage taken if you block, however with some caveats. If you do not time your block, ie do not use block within 0.2 seconds of the attack landing, you will take health and stamina damage which is displayed at the bottom of your screen. If this fills up to 100%, you will get staggered and will take 5x damage until you recover. Moral of the story here is git gud, arrows and magic can also be blocked.
+This prevents all damage taken from melee, ranged and spell damage (not concentrated spells) if you bash right before. Spells and projectiles will also be reflected if timed correctly.
 
-2. Yamete! 
-
-The combat sex mod of this list. By default you have a 25% chance to lose a piece of armour when you take a hit. Timed parries do not count as hits so getting good at that is essential to staying on your feet and not being stripped all the time. Once you are down to 1 piece of armour the next hit will knock you down and the npc who landed the last hit will assault you in a sexlab scene.
-
-3. Attack Behaviour Revamp
+2. Attack Behaviour Revamp
 
 This introduces FULL attack commitment. There is no sliding around BS here. You attack, you plant yourself. Plan around it. All weapons have an alternate attack mode if you tap both mouse buttons at once. 
 
-4. Skill and visual progression
+3. Precision
+
+This causes all weapons to now have accurate hitbox collision in accordance to their weapon model, this means your choice of weapon will be far more impactful and melee combat a lot more responsive.
+
+4. Yamete Kudasai
+
+The combat sex mod of this list. By default you have a 4.5% chance to lose a piece of armour when you take a hit. Elden parries do not count as hits so getting good at that is essential to staying on your feet and not being stripped all the time. Once you are down to 1 piece of armour the next hit will knock you down and the npc who landed the last hit will assault you in a sexlab scene.
+
+
+5. Skill and visual progression
 
 Animations will change as you level up your skills and unlock certain perks. Some animations are also tied to the equipment you're using. I won't list all the changes, there's too many and it's more interesting finding things out by yourself. These are not just visual changes, some animations actually do more hits while it's playing resulting in more damage.
 
