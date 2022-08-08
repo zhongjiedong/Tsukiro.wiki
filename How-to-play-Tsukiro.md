@@ -73,5 +73,3 @@ This modlist utilises the Experience mod, you only gain experience for explorati
 Make sure to spend your skill points first before selecting a primary attribute.
 
 ![SkyrimSE 2022-03-02 00-43-09](https://user-images.githubusercontent.com/20669755/156275634-75f381eb-95dc-4b04-baa2-fd1c5bf87b68.png)
-
-As for skill overhauls, we have the newly released Odin to refresh the vanilla magic system, the perk tree we are using is Vokrii.
