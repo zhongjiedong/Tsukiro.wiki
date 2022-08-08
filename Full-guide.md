@@ -16,9 +16,7 @@ Nexus Mods
 
 Lovers Lab
 
-Vector Plexus
-
-Login to Vector Plexus and Nexus Mods in your web browser and then wabbajack before continuing.
+Login to Nexus Mods in your web browser and then wabbajack before continuing.
 
 ![](https://raw.githubusercontent.com/zhongjiedong/Tsukiro/main/2022-01-23%2003_02_14-Window.png)
 
