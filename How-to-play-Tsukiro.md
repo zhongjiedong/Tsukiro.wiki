@@ -44,6 +44,29 @@ The combat sex mod of this list. By default you have a 4.5% chance to lose a pie
 
 Animations will change as you level up your skills and unlock certain perks. Some animations are also tied to the equipment you're using. I won't list all the changes, there's too many and it's more interesting finding things out by yourself. These are not just visual changes, some animations actually do more hits while it's playing resulting in more damage.
 
+# Levelling and character development
+
+This modlist utilises the Experience mod, you only gain experience for exploration, killing enemies, reading books and quest completion, in conjunction with this we have an Oblivion Style skill system. You get a certain amount per level up and can assign them to ANY skill instead of having to level the skills by using them. You must spend your level up health/magicka/stamina point and then sleep to assign skill points.
+
+![ezgif-5-097e68a73c](https://user-images.githubusercontent.com/20669755/184233687-b141cee7-e4be-4bd8-8f3a-44d0a5432910.gif)
+
+# Formation with Followers
+
+This mod allows your followers to keep up with you without the unimmersive teleporting. Simply use the left arrow key while your cursor is over a follower and set their position:
+
+![ezgif-5-c9496bd020](https://user-images.githubusercontent.com/20669755/184235999-f073747f-8272-4d95-a244-c5723279cc4b.gif)
+
+As you can see the result is quite positive
+
+![ezgif-5-b9c833f8d6](https://user-images.githubusercontent.com/20669755/184235299-ffe86e67-72b2-4084-ac5a-37c07d4a2708.gif)
+
+# Grimy Utilities
+
+This has many functions but the primary one I installed this for is for spell hotkeying. This means you can cast spells instantly with a hotkey without equipping it.
+
+![ezgif-5-26286c6d22](https://user-images.githubusercontent.com/20669755/184236746-bcacfe3a-1aca-4de1-bb18-f8a918677908.gif)
+
+
 # Content and quests
 
 This list includes Legacy of the Dragonborn and assumes you are the dragonborn, however with a twist. 
@@ -65,11 +88,3 @@ Darkend makes an appearance as well, questless Dark Souls inspired new land to e
 Some of the dungeons you might be familiar with might not be so familiar anymore.
 
 Some Bandit locations will also not what you're used to.
-
-# Levelling and character development
-
-This modlist utilises the Experience mod, you only gain experience for exploration, killing enemies, reading books and quest completion, in conjunction with this we have an Oblivion Style skill system. You get a certain amount per level up and can assign them to ANY skill instead of having to level the skills by using them. You can raise a skill by a maximum of 5 per level so plan accordingly, skills are capped depending on your level.
-
-Make sure to spend your skill points first before selecting a primary attribute.
-
-![SkyrimSE 2022-03-02 00-43-09](https://user-images.githubusercontent.com/20669755/156275634-75f381eb-95dc-4b04-baa2-fd1c5bf87b68.png)
