@@ -64,7 +64,7 @@ As you can see the result is quite positive
 
 This has many functions but the primary one I installed this for is for spell hotkeying. This means you can cast spells instantly with a hotkey without equipping it.
 
-![ezgif-5-26286c6d22](https://user-images.githubusercontent.com/20669755/184236746-bcacfe3a-1aca-4de1-bb18-f8a918677908.gif)
+![ezgif-4-b5797bc98a](https://user-images.githubusercontent.com/20669755/184350090-bd2f3870-00d6-4727-8969-b6fa4d96476b.gif)
 
 
 # Content and quests
