@@ -1,9 +1,3 @@
-### Why can't I fast travel?
-
-Fast travel is limited in this modlist, however vanilla travel options such as carriages and ferries still exist, there are also more of them.
-
-The Dev Aveza is an airship you gain from progressing the Legacy of the Dragonborn quests, this can also function as fast travel and even has locations you wouldn't normally have.
-
 ### How do I start the main story quest? 
 
 You must absorb a dragon soul.
@@ -33,10 +27,6 @@ Enable these mods at the bottom of your MO2:
 ### Controller support
 
 See [Here](https://github.com/zhongjiedong/Tsukiro/wiki/Controller-support)
-
-### Game Difficulty
-
-This modlist isn't easy, it's following the Soulsborne style of gaming philosophy. If you don't like it then don't play it. If you really still want to play it you can adjust MCM settings for Inpa - Sekiro Combat at your own discretion.
 
 ### Starting an alternate Character
 
