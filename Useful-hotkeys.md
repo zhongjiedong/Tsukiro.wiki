@@ -2,11 +2,19 @@
 
 Target lock - V
 
+# Formation with Followers
+
+Left arrow key with cursor over follower - set formation
+
+# Simplest horses
+
+U - Horse UI
+
 # Yamete
 
-PGDN(Page down) - pause/unpause Yamete
+numpad - - toggle capture window
 
-numpad / - toggle reaper's mercy
+numpad / - toggle hunter's pride
 
 # Sexlab (during scenes)
 
@@ -34,23 +42,11 @@ Print Screen - take screenshot
 
 Scroll Lock - take screenshot with no UI
 
-F12 - take screenshot with reshade (captures UI and console etc). This goes into the Tsukiro Stock Game\reshade-screenshots folder
-
 If screenshots are not appearing you need to edit your paths like so:
 
 ![](https://cdn.discordapp.com/attachments/817155348539506689/855546377472180324/2021-06-18_21_35_12-Skyrim_Special_Edition_Mod_Organizer_v2.4.2_zhongjiedong_.png)
 
 ![](https://cdn.discordapp.com/attachments/817155348539506689/855546376255045662/2021-06-18_21_35_23-INI_Files.png)
-
-` (above the tab key) - open console
- 
-Console commands:
-
-TFC - toggle freecam
-
-TFC 1 - toggle freecam and freeze time
-
-SUCSM 1 - slow down camera
 
 # Optimal Potion Hotkey - Use potions in your inventory based on resource missing
 
@@ -63,3 +59,4 @@ H - use Magicka Potion
 # Equipment toggle
 
 Down arrow key = toggle helmet off/on
+
