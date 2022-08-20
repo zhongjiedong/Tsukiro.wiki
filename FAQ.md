@@ -1,3 +1,8 @@
+### How do I customise my body?
+
+Use racemenu morphs, building a body in bodyslide will completely bug out all NPCs in game as they require the base body that comes with the list.
+
+
 ### How do I start the main story quest? 
 
 You must absorb a dragon soul.
