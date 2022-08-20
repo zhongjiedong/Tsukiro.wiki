@@ -17,8 +17,6 @@ Change your block key here!
 
 ## My recommended key layout is this: Lctrl = Sneak, Shift = dodge, Lalt = sprint
 
-CUSTOMISE YOUR BODY IN RACEMENU ONLY USING BHUNP MORPHS OR HIMBO MORPHS. YOU HAVE NO REASON TO EVER USE BODYSLIDE.
-
 This modlist is heavily combat focused, trying to bring Skyrim's combat out of the middle ages.
 
 Key mods:
