@@ -1,7 +1,5 @@
 The modlist contains the following mods to make controllers smoother and more viable with this list:
 
-[Hotkey Potions](https://www.nexusmods.com/skyrimspecialedition/mods/60243)
-
 [Serio's Cycle Hotkeys](https://www.nexusmods.com/skyrimspecialedition/mods/27184)
 
 [The Ultimate Control Scheme](https://www.nexusmods.com/skyrimspecialedition/mods/29381)
