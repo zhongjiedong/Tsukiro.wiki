@@ -43,7 +43,7 @@ Simply delete the folder in which you installed the modlist
 
 ### I have a question/I have a bug
 
-I reside here for any questions related to playing the modlist: https://discord.gg/VVRWPJmgf7
+I reside here for any questions related to playing the modlist: https://discord.gg/D4Xaya58fM
 
 If you have a bug report please use the github issue reporter, otherwise I will most likely ignore it if you just ping me on discord.
 
