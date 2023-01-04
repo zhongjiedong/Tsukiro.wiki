@@ -6,4 +6,4 @@ Please download the mods here manually if Wabbajack is having trouble downloadin
 
 [[Cloud] ClubWear - BHUNP.zip](https://www.mediafire.com/file/k4cjv5te45uystp/[Cloud]+ClubWear+-+BHUNP.zip/file)
 
-[Serenity 3DNPC BSA Proper.7z](https://build.wabbajack.org/authored_files/direct_link/Serenity%203DNPC%20BSA%20Proper.7z_fdc6bf82-2a9c-4ed1-bd1d-1408cb02ef49)
+[Serenity 3DNPC BSA Proper.7z](https://build.wabbajack.org/authored_files/direct_link/Serenity%203DNPC%20BSA%20Proper.7z_5f4f4e64-4c67-42ee-b249-de8277cc67a5)
